@@ -109,7 +109,14 @@ if ( ! class_exists( 'Alg_WC_Payment_Gateways_By_User_Roles_Settings_General' ) 
 							'title' => $gateway->title,
 							'type'  => 'title',
 							'id'    => 'alg_wc_gateway_roles_' . $key,
-							'desc'  => ( ! in_array( $key, array( 'bacs', 'cheque', 'cod', 'paypal' ) ) ? apply_filters( //phpcs:ignore
+							'desc'  => ( ! in_array( $key, array(
+								'bacs',
+								'cheque',
+								'cod',
+								'paypal',
+								'ppcp-gateway',
+								'stripe'
+							) ) ? apply_filters( //phpcs:ignore
 								'alg_wc_payment_gateways_by_user_roles_settings',
 								'<span style="background-color: #fafafa; padding: 10px;">' . sprintf(
 									'You will need %s plugin to set roles for "%s" gateway.',
@@ -132,7 +139,14 @@ if ( ! class_exists( 'Alg_WC_Payment_Gateways_By_User_Roles_Settings_General' ) 
 							'options'           => $user_roles,
 							'custom_attributes' => array_merge(
 								array( 'data-placeholder' => __( 'Select user roles...', 'payment-gateways-by-user-roles-for-woocommerce' ) ),
-								( ! in_array( $key, array( 'bacs', 'cheque', 'cod', 'paypal' ) ) ? //phpcs:ignore
+								( ! in_array( $key, array(
+									'bacs',
+									'cheque',
+									'cod',
+									'paypal',
+									'ppcp-gateway',
+									'stripe'
+								) ) ? //phpcs:ignore
 								apply_filters( 'alg_wc_payment_gateways_by_user_roles_settings', array( 'disabled' => 'disabled' ), 'array' ) : array() )
 							),
 						),
@@ -148,7 +162,14 @@ if ( ! class_exists( 'Alg_WC_Payment_Gateways_By_User_Roles_Settings_General' ) 
 							'options'           => $user_roles,
 							'custom_attributes' => array_merge(
 								array( 'data-placeholder' => __( 'Select user roles...', 'payment-gateways-by-user-roles-for-woocommerce' ) ),
-								( ! in_array( $key, array( 'bacs', 'cheque', 'cod', 'paypal' ) ) ? //phpcs:ignore
+								( ! in_array( $key, array(
+									'bacs',
+									'cheque',
+									'cod',
+									'paypal',
+									'ppcp-gateway',
+									'stripe'
+								) ) ? //phpcs:ignore
 								apply_filters( 'alg_wc_payment_gateways_by_user_roles_settings', array( 'disabled' => 'disabled' ), 'array' ) : array() )
 							),
 						),
